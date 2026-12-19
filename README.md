@@ -1,212 +1,221 @@
 
-<!-- =============== HERO BANNER =============== -->
-
+<!-- ================= HERO BANNER ================= -->
 <p align="center">
-  <img src="./a_high_quality_colorful_digital_illustration_bann.png"
+  <img src="./a_high_quality_colorful_digital_illustration_bann%20(1).png"
        width="100%"
        alt="Chintha Bhanurekha Developer Banner"/>
 </p>
 
-<h1 align="center">
-  Hi 👋, I'm Chintha Bhanurekha
-</h1>
+<h1 align="center">Hi 👋, I'm Chintha Bhanurekha</h1>
 
 <h3 align="center">
   Software Developer | Java Full Stack Developer | B.Tech CSE Graduate
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Java+Full+Stack+Developer;Building+Scalable+Applications;Learning+Advanced+Java+%26+Spring+Boot;Code.+Learn.+Build.+Repeat."/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Developer;Passionate+Software+Developer;Building+Real-World+Projects;Always+Learning+New+Technologies" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-FFC857?style=for-the-badge&logo=openjdk&logoColor=071B25"/>
-  <img src="https://img.shields.io/badge/Python-00D9FF?style=for-the-badge&logo=python&logoColor=071B25"/>
-  <img src="https://img.shields.io/badge/Full%20Stack-00BFA6?style=for-the-badge&logo=code&logoColor=071B25"/>
+  <a href="https://github.com/chintha-bhanurekha">
+    <img src="https://img.shields.io/badge/GitHub-071B25?style=for-the-badge&logo=github&logoColor=00D9FF"/>
+  </a>
+  <a href="https://www.linkedin.com/in/bhanurekha-chintha">
+    <img src="https://img.shields.io/badge/LinkedIn-071B25?style=for-the-badge&logo=linkedin&logoColor=00D9FF"/>
+  </a>
+  <a href="mailto:bhanu008084@gmail.com">
+    <img src="https://img.shields.io/badge/Email-071B25?style=for-the-badge&logo=gmail&logoColor=FFC857"/>
+  </a>
 </p>
 
 ---
 
-## 👩‍💻 About Me
+## 🌊 About Me
 
-<p align="center">
-  <img src="https://img.shields.io/badge/ABOUT%20ME-00D9FF?style=for-the-badge"/>
-</p>
-
-- 🎓 B.Tech in Computer Science & Engineering.
-- 💼 Java Full Stack Developer Intern at TAP Academy, Bengaluru.
-- 🌱 Currently learning **Advanced Java, JDBC, Servlets, JSP, Spring Boot and SQL**.
-- 💡 Passionate about building scalable web applications.
-- 💻 Strong foundation in Core Java and OOP concepts.
-- 🎯 Looking for Software Developer opportunities.
-- 🚀 Always learning and improving my development skills.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Developer-Mindset-00BFA6?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Always-Learning-FFC857?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Problem-Solver-00D9FF?style=flat-square"/>
-</p>
+- 🎓 B.Tech graduate in Computer Science Engineering.
+- 💻 Interested in Software Development and Java Full Stack Development.
+- 🚀 Completed Java Full Stack training at TAP Academy.
+- ☕ Strong foundation in Java and Object-Oriented Programming.
+- 🗄️ Learning JDBC, Servlets, JSP, SQL and Advanced Java.
+- 🌱 Currently exploring Spring Boot, Hibernate and REST APIs.
+- 🎯 Looking for opportunities as a Software Developer.
+- 🤝 Interested in learning, building and collaborating on projects.
 
 ---
 
-## 🛠️ Tech Stack
+## ⚡ Technical Skills
 
-### 💻 Programming Languages
-
+### Programming Languages
 <p>
-  <img src="https://img.shields.io/badge/Java-FFC857?style=for-the-badge&logo=openjdk&logoColor=071B25"/>
-  <img src="https://img.shields.io/badge/Python-00D9FF?style=for-the-badge&logo=python&logoColor=071B25"/>
+  <img src="https://skillicons.dev/icons?i=java,python" />
 </p>
 
-### 🎨 Frontend
-
+### Frontend Development
 <p>
-  <img src="https://img.shields.io/badge/HTML5-EF6C35?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-2196F3?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://skillicons.dev/icons?i=html,css,javascript" />
 </p>
 
-### ⚙️ Backend
-
+### Backend Development
 <p>
-  <img src="https://img.shields.io/badge/JDBC-00BFA6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Servlets-00BFA6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/JSP-FFC857?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Flask-FFFFFF?style=for-the-badge&logo=flask&logoColor=071B25"/>
+  <img src="https://skillicons.dev/icons?i=flask" />
 </p>
 
-### 🗄️ Database
-
+### Database
 <p>
-  <img src="https://img.shields.io/badge/MySQL-00D9FF?style=for-the-badge&logo=mysql&logoColor=071B25"/>
+  <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
-### 🧰 Tools & Platforms
-
+### Tools & Technologies
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-071B25?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,maven" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🍔 FoodExpress – Online Food Delivery Application
+### 1. FoodExpress – Online Food Ordering Application
 
-A full-stack food ordering web application built using Java technologies following MVC architecture.
+**Technologies:** Java, JSP, Servlets, JDBC, MySQL
 
-**Features**
-- User Registration & Login
-- Restaurant & Menu Management
-- Shopping Cart
-- Checkout & Order Placement
-- Order History
-- Session Management
-- Admin Dashboard
+- Developed a Java-based food ordering application.
+- Implemented user login and registration.
+- Worked on restaurant and menu management.
+- Implemented cart and order-related functionality.
+- Used JDBC and MySQL for database connectivity.
 
-**Tech Stack:** Java | JSP | Servlets | JDBC | MySQL | Docker
+🔗 [View Repository](https://github.com/chintha-bhanurekha/FoodExpress)
 
-<p>
-  <a href="https://github.com/chintha-bhanurekha/FoodExpress">
-    <img src="https://img.shields.io/badge/VIEW%20SOURCE%20CODE-00D9FF?style=for-the-badge&logo=github&logoColor=071B25"/>
-  </a>
-  <a href="https://foodexpress-uokd.onrender.com">
-    <img src="https://img.shields.io/badge/LIVE%20DEMO-FFC857?style=for-the-badge&logo=googlechrome&logoColor=071B25"/>
-  </a>
-</p>
+🌐 [Live Demo](https://foodexpress-uokd.onrender.com)
+
+### 2. Calculator App
+
+**Technologies:** HTML
+
+A calculator application developed as a frontend project.
+
+🔗 [View Repository](https://github.com/chintha-bhanurekha/calculator-app1)
+
+### 3. Restaurant Menu
+
+**Technologies:** HTML
+
+A restaurant menu webpage created using HTML.
+
+🔗 [View Repository](https://github.com/chintha-bhanurekha/Restaurant-menu)
+
+### 4. Indian Cinema HTML Project
+
+**Technologies:** HTML
+
+A web project focused on Indian cinema.
+
+🔗 [View Repository](https://github.com/chintha-bhanurekha/indian-cinema-html-project)
+
+### 5. Multimedia Blog
+
+**Technologies:** HTML
+
+A multimedia blog webpage developed using HTML.
+
+🔗 [View Repository](https://github.com/chintha-bhanurekha/Multimedia-Blog)
+
+### 6. Bhanurekha Portfolio
+
+**Technologies:** HTML
+
+A personal portfolio website project.
+
+🔗 [View Repository](https://github.com/chintha-bhanurekha/bhanurekha-portfolio)
+
+---
+
+## 🔬 Currently Working On
+
+### PanamaMatrix – Advanced Java Project
+
+**Status:** In Progress
+
+Exploring advanced Java concepts, including:
+
+- Foreign Function & Memory API
+- Java Vector API
+- JNI – Java Native Interface
+- Java Performance Benchmarking
+
+🔗 [View Repository](https://github.com/chintha-bhanurekha/panama-matrix-member1)
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%"
+  <img height="165"
        src="https://github-readme-stats.vercel.app/api?username=chintha-bhanurekha&show_icons=true&hide_border=true&bg_color=071B25&title_color=00D9FF&text_color=EAFBFF&icon_color=FFC857"/>
-  <img width="49%"
+  <img height="165"
        src="https://github-readme-stats.vercel.app/api/top-langs/?username=chintha-bhanurekha&layout=compact&hide_border=true&bg_color=071B25&title_color=00D9FF&text_color=EAFBFF"/>
 </p>
-
----
 
 ## 🔥 GitHub Streak
 
 <p align="center">
-  <img width="75%"
-       src="https://streak-stats.demolab.com?user=chintha-bhanurekha&background=071B25&ring=00D9FF&fire=FFC857&currStreakLabel=00D9FF&sideLabels=EAFBFF&currStreakNum=FFC857&sideNums=EAFBFF&dates=9DB7C2&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=chintha-bhanurekha&background=071B25&ring=00D9FF&fire=FFC857&currStreakLabel=00D9FF&sideLabels=EAFBFF&currStreakNum=FFC857&sideNums=EAFBFF&dates=9DB7C2&hide_border=true"/>
 </p>
-
----
 
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img width="100%"
-       src="https://github-readme-activity-graph.vercel.app/graph?username=chintha-bhanurekha&bg_color=071B25&color=EAFBFF&line=00D9FF&point=FFC857&area=true&hide_border=true"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chintha-bhanurekha&bg_color=071B25&color=EAFBFF&line=00D9FF&point=FFC857&area=true&hide_border=true"/>
 </p>
 
 ---
 
 ## 🏆 Achievements
 
-<p>
-  <img src="https://img.shields.io/badge/NPTEL-Cloud%20Computing%20Silver%20Medal%20(77%25)-FFC857?style=for-the-badge"/>
-</p>
-
 - 🥈 NPTEL Cloud Computing – Silver Medal (77%).
-- ☁️ Successfully developed and deployed FoodExpress on Render Cloud.
-- 💻 Java Full Stack Developer Intern at TAP Academy.
+- 🎓 Completed Java Full Stack training at TAP Academy.
+- 🚀 Developed and deployed the FoodExpress project.
 
 ---
 
-## 📚 Currently Learning
+## 🌱 Currently Learning
 
-- Advanced Java & JDBC
+- Advanced Java
+- JDBC
 - Spring Boot
 - Hibernate
 - REST APIs
-- React
 - Advanced SQL
 - Data Structures & Algorithms
-- LeetCode Problem Solving
+- Problem Solving with LeetCode
 
 ---
 
-## 🤝 Open To Collaborate
+## 🤝 Open to Collaborate
 
-- Java Projects
+I'm interested in collaborating on:
+
+- Java Development Projects
 - Full Stack Web Applications
-- Open Source Contributions
-- Beginner-Friendly Projects
-- Software Developer Opportunities
+- Backend Development
+- Open Source Projects
 
 ---
 
 ## 📄 Resume
 
-<p align="center">
-  <a href="./Chintha_Bhanurekha_Resume.pdf">
-    <img src="https://img.shields.io/badge/DOWNLOAD%20MY%20RESUME-FFC857?style=for-the-badge&logo=adobeacrobatreader&logoColor=071B25"/>
-  </a>
-</p>
+📌 [View My Resume](./Chintha_Bhanurekha_Resume.pdf)
 
 ---
 
-## 📫 Let's Connect
+## 📬 Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/bhanurekha-chintha">
-    <img src="https://img.shields.io/badge/LinkedIn-00D9FF?style=for-the-badge&logo=linkedin&logoColor=071B25"/>
-  </a>
-  <a href="https://github.com/chintha-bhanurekha">
-    <img src="https://img.shields.io/badge/GitHub-071B25?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-00D9FF?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:bhanu008084@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-FFC857?style=for-the-badge&logo=gmail&logoColor=071B25"/>
+    <img src="https://img.shields.io/badge/Gmail-Contact-FFC857?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
@@ -215,19 +224,9 @@ A full-stack food ordering web application built using Java technologies followi
 ## 💡 Developer Quote
 
 <p align="center">
-  <b>"Code. Learn. Build. Repeat."</b>
-</p>
-
-## 💖 Thanks for Visiting!
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071B25,50:00BFA6,100:FFC857&height=130&section=footer"/>
+  <i>"Great things are done by a series of small things brought together."</i>
 </p>
 
 <p align="center">
-  ⭐ If you like my work, consider giving a star to my repositories!
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=chintha-bhanurekha&label=Profile%20Visitors&color=00BFA6&style=for-the-badge"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071B25,50:007F91,100:00D9FF&height=120&section=footer"/>
 </p>
